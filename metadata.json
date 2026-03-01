@@ -1,0 +1,7 @@
+{
+  "name": "Public Data Structurizer",
+  "description": "An AI-powered platform to extract and normalize public data from government tenders and infrastructure reports into structured formats.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
